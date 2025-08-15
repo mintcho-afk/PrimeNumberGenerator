@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=PrimeNumberGenerator
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=num
+comment2.target=boolean\ isPrime(int)
+comment2.text=\r\n\ method\ to\ check\ if\ a\ number\ is\ prime\ or\ not.\r\n
+numComments=3
